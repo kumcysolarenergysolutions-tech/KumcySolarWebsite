@@ -1,0 +1,100 @@
+media:
+  input: uploads
+  output: uploads
+
+content:
+  - name: products
+    label: Solar Products
+    type: file
+    path: data/products.json
+    list: true
+    fields:
+      - name: name
+        type: string
+        required: true
+      - name: category
+        type: select
+        options:
+          values:
+            - Solar Panels
+            - Inverters
+            - Batteries
+            - Accessories
+      - name: brand
+        type: string
+      - name: wattage
+        type: string
+      - name: description
+        type: text
+      - name: price
+        type: string
+      - name: image
+        type: image
+      - name: available
+        type: boolean
+
+  - name: solar-tips
+    label: Solar Tips
+    type: collection
+    path: content/solar-tips
+    filename: "{primary}.md"
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+      - name: image
+        type: image
+      - name: body
+        type: rich-text
+
+  - name: projects
+    label: Installation Projects
+    type: collection
+    path: content/projects
+    fields:
+      - name: title
+        type: string
+      - name: location
+        type: string
+      - name: date
+        type: date
+      - name: image
+        type: image
+      - name: description
+        type: rich-text
+
+  - name: promotions
+    label: Promotions
+    type: collection
+    path: content/promotions
+    fields:
+      - name: title
+        type: string
+      - name: description
+        type: rich-text
+      - name: image
+        type: image
+      - name: active
+        type: boolean
+
+  - name: business
+    label: Business Information
+    type: file
+    path: data/business.json
+    fields:
+      - name: business_name
+        type: string
+      - name: phone
+        type: string
+      - name: whatsapp
+        type: string
+      - name: email
+        type: string
+      - name: location
+        type: string
+
+settings:
+  content:
+    merge: true
