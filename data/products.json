@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Solar Panels ",
+    "category": "Solar Panels",
+    "brand": "JA solar, Jinko panels, Longi panels ",
+    "wattage": "590w to 725w",
+    "price": "#",
+    "image": "uploads/IMG-20260112-WA0004.jpg",
+    "available": true
+  },
+  {
+    "name": "Inverters",
+    "category": "Inverters",
+    "brand": "Deye, Growth, Cworth, Felicity, JsdSolar, Beve inverters ",
+    "wattage": "Available in all wattages ",
+    "description": "HIGH-PERFORMANCE SOLAR INVERTERS\n\nEnjoy reliable, efficient, and uninterrupted power with quality solar inverters designed to convert solar energy into usable electricity for your home, business, or industrial operations.\n\nAt Kumcy Integrated Ventures, we supply genuine solar inverters from reputable manufacturers, offering dependable power solutions for different energy requirements and applications.\n\nKey Features:\n\n- Efficient DC-to-AC power conversion.\n- Reliable and stable power output.\n- Advanced battery management and protection features (model-dependent).\n- Smart monitoring capabilities on supported models.\n- Compatible with suitable solar panels and battery systems.\n- Available in different capacities to meet varying power demands.\n\nAvailable Brands:\n\n- Deye\n- Growatt\n- Haisic\n- Felicity\n- Cworth\n- Jsdsolar\n- Beve\n\nIdeal For:\nResidential buildings, offices, commercial facilities, industrial applications, and solar power projects.\n\nOUR QUALITY PROMISE\n\nWe deal exclusively in 100% original and genuine solar inverters. No counterfeit products, no compromised quality—only authentic products from reputable manufacturers.\n\nWhy Choose Kumcy Integrated Ventures?\n\nWe provide quality solar products at competitive prices, with options for individual purchases and bulk orders.\n\nContact us today for product availability, specifications, and quotations.",
+    "price": "#",
+    "image": "uploads/98124.png",
+    "available": true
+  }
+]
